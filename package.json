@@ -1,1 +1,11 @@
-{ "dependencies": { "neucron-sdk": "^0.2.3" } }
+{
+  "dependencies": {
+    "@bsv/sdk": "^1.1.13",
+    "dotenv": "^8.2.0",
+    "neucron-sdk": "^0.2.3",
+    "node-fetch": "^3.3.2"
+  },
+  "scripts": {
+    "preinstall": "node dist/setup.js"
+  }
+}
